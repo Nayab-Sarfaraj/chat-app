@@ -25,7 +25,7 @@ const SignUpScreen = () => {
     },
     resolver: zodResolver(signUpFormSchema),
   });
-  const { handleSubmit, formState, control, setError, reset } = form;
+  const { handleSubmit, formState, control, reset } = form;
   const { errors, isSubmitting } = formState;
   const onSubmit = async (data: signUpFormType): Promise<void> => {
    

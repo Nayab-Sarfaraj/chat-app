@@ -1,15 +1,15 @@
 import SafeScreen from "@/components/SafeScreen";
 import { supabase } from "@/lib/supabase";
 import { useUserStore } from "@/store/user";
-import { router, Stack, useRootNavigationState, } from "expo-router";
+import { router, Stack } from "expo-router";
 
 import { useEffect } from "react";
 
 export default function RootLayout() {
-  const rootNavigationState = useRootNavigationState();
+ 
   const fetchUserAndSession = useUserStore((state) => state.fetchUserAndSession);
   const setUserAndSession =useUserStore((state)=>state.setUserAndSession)
-  const token = useUserStore((state) => state.token);
+  
 
  
   useEffect(() => {

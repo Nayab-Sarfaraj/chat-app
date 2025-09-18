@@ -11,7 +11,7 @@ const socket=useSocket()
      socket.on("get-online-user",(data:string[])=>{
       setIsOnline(data.includes(String(receiver.supabaseId)))
       })
-  },[])
+  },[socket])
   return (
   <View style={styles.container}>
 

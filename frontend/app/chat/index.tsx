@@ -3,13 +3,13 @@ import Message from "@/components/Message";
 import useSocket from "@/lib/socket";
 import { useMessageStore } from "@/store/message";
 import { useUserStore } from "@/store/user";
+import Feather from '@expo/vector-icons/Feather';
 import { useLocalSearchParams } from "expo-router/build/hooks";
 import React, { useEffect, useRef, useState } from "react";
 import {
   ActivityIndicator,
   FlatList,
   StyleSheet,
-  Text,
   TextInput,
   TouchableOpacity,
   View
@@ -35,9 +35,8 @@ const ChatScreen = () => {
   
   
 useEffect(()=>{
- 
   fetchConversation(receiver.supabaseId)
-},[])
+},[receiver])
 useEffect(() => {
   const handleNewMessage = (data: IMessage) => {
     console.log("listening")
@@ -80,12 +79,15 @@ if(!sender)return <ActivityIndicator size={"large"} />
             keyExtractor={(item) => String(item._id)}
             contentContainerStyle={styles.messageList}
             showsVerticalScrollIndicator={false}
+              onContentSizeChange={() => flatListRef.current?.scrollToEnd({ animated: true })}
+
           />
           <View></View>
           <View style={styles.inputContainer}>
             <TextInput style={styles.input} placeholder="Type a message..." value={message} onChangeText={setMessage} />
             <TouchableOpacity style={styles.sendButton} onPress={handleSendMessage} disabled={message.trim()===""}>
-              <Text style={styles.sendButtonText} >Send</Text>
+              {/* <Text style={styles.sendButtonText} >Send</Text> */}
+              <Feather name="send" size={24} color="white" />
             </TouchableOpacity>
           </View>
         </View>
@@ -183,8 +185,9 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#D1D5DB",
     borderRadius: 8,
-    padding: 8,
+    padding: 10,
     marginRight: 8,
+    fontSize:16
   },
   sendButton: {
     backgroundColor: "#3B82F6",

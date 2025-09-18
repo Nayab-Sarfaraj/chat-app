@@ -7,7 +7,7 @@ export interface UserFromBackend{
   supabaseId:string
   email:string
   bio:string
-  createdAt:Date
+createdAt: string | Date
 }
 
 export interface UserStore {

@@ -1,4 +1,3 @@
-
 import HomeHeader from "@/components/HomeHeader";
 import Users from "@/components/Users";
 import useSocket from "@/lib/socket";
@@ -20,14 +19,17 @@ export default function Index() {
   }
 
   useEffect(()=>{
+    fetchUsers()
+  },[])
+  useEffect(()=>{
     if(socket){
       socket.on("get-online-user",(data)=>{
         setActiveUsers(data)
       })
     }
-    fetchUsers()
+  
     
-  },[])
+  },[socket])
  
 
 

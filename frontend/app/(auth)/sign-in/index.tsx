@@ -23,7 +23,7 @@ const SignInScreen = () => {
     resolver: zodResolver(signInFormSchema),
   });
   const { handleSubmit, formState, control, setError, reset } = form;
-  const { errors, isSubmitting } = formState;
+  const { errors } = formState;
   const onSubmit = async (data: signInFormType): Promise<void> => {
     console.log(data);
     const { data: signInResponse, error } =

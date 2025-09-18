@@ -1,14 +1,13 @@
-import { useUserStore } from '@/store/user';
-import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
-import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, Button, Image, ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
-import AntDesign from '@expo/vector-icons/AntDesign';
 import BioCard from '@/components/BioCard';
+import { useUserStore } from '@/store/user';
+import AntDesign from '@expo/vector-icons/AntDesign';
+import React, { useEffect, useState } from 'react';
+import { ActivityIndicator, Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 const Account = () => {
-  const { profileLoading, fetchProfile, profile, error,editBio } = useUserStore()
+  const { profileLoading, fetchProfile, profile, editBio } = useUserStore()
   const [isEditing,setIsEditing]=useState(false)
-  const [bio,setBio]=useState(profile?.bio)
-  const [isImageEditing,setIsImageEditing]=useState(false)
+  const [bio,setBio]=useState(profile?.bio ?? "")
+  
 
   useEffect(() => {
     fetchProfile()
@@ -21,10 +20,10 @@ const Account = () => {
     await editBio(bio)
     setIsEditing(false)
   }
-
+if(!profile&&!profileLoading)return <Text>No User</Text>
   return (
     <ScrollView contentContainerStyle={styles.container}>
-      {/* Profile Picture */}
+   
     <View>
         <Image
         source={{ uri: profile?.avatar }}
@@ -43,7 +42,7 @@ const Account = () => {
 
       {/* Joined At */}
       <Text style={styles.joinedAt}>
-        Joined on {new Date(profile?.createdAt).toLocaleDateString()}
+        Joined on {new Date(profile?.createdAt || Date.now()).toLocaleDateString()}
       </Text>
 
    <BioCard isEditing={isEditing} setBio={setBio} setIsEditing={setIsEditing} bio={bio} handleEdit={handleEdit} profile={profile} />

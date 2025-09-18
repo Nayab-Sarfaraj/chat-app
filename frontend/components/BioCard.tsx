@@ -4,10 +4,10 @@ import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons'
 import { UserFromBackend } from '@/types/user'
 interface IBioCardProps{
     bio:string,
-    profile:UserFromBackend,
+    profile:UserFromBackend | null,
     handleEdit:()=>Promise<void>
     isEditing:boolean
-      setBio: React.Dispatch<React.SetStateAction<string | undefined>>
+      setBio: React.Dispatch<React.SetStateAction<string >>
   setIsEditing: React.Dispatch<React.SetStateAction<boolean>>
 }
 const BioCard = ({isEditing,bio,setBio,profile,handleEdit,setIsEditing}:IBioCardProps) => {
@@ -20,7 +20,7 @@ const BioCard = ({isEditing,bio,setBio,profile,handleEdit,setIsEditing}:IBioCard
             </View>
              <View style={styles.bioEditBtnContainer}>
               <Button title='Cancel' onPress={()=>{setIsEditing(false)
-               setBio(profile?.bio)
+               setBio(profile?.bio || "")
               }} />
              <Button title="Save" onPress={handleEdit} />
             </View>

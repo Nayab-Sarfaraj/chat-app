@@ -1,8 +1,8 @@
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native'
-import React from 'react'
-import { supabase } from '@/lib/supabase'
-import AntDesign from '@expo/vector-icons/AntDesign';
 import Logo from '@/assets/Logo';
+import { supabase } from '@/lib/supabase';
+import AntDesign from '@expo/vector-icons/AntDesign';
+import React from 'react';
+import { StyleSheet, TouchableOpacity, View } from 'react-native';
 const HomeHeader = () => {
     const handleLogout=async()=>{
     await supabase.auth.signOut()

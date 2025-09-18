@@ -37,7 +37,7 @@ export const useUserStore = create<UserStore>((set,get) => ({
            console.log(data)
            set({users:data.data,usersLoading:false})   
      } catch (error) {
-        console.error("Error while fetching the users",error?.message)
+        console.error("Error while fetching the users",error)
         if(error instanceof Error)set({error:error.message})
        
         

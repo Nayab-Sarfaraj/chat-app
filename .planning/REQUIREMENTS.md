@@ -48,8 +48,8 @@ Requirements for the hardening milestone. Each maps to a roadmap phase.
 ### Backend
 
 - [x] **BE-01**: `userSocketMap` is typed as `Record<string, string>`
-- [ ] **BE-02**: Dead code is removed — `loadEnv.ts`, the orphaned `messageSchema` declarations, and hardcoded test UUIDs
-- [ ] **BE-03**: `updateUser` is scoped to match its actual behavior (renamed to bio-only, or given an explicit field allowlist)
+- [x] **BE-02**: Dead code is removed — `loadEnv.ts`, the orphaned `messageSchema` declarations, and hardcoded test UUIDs
+- [x] **BE-03**: `updateUser` is scoped to match its actual behavior (renamed to bio-only, or given an explicit field allowlist)
 
 ### Performance
 
@@ -63,7 +63,7 @@ Requirements for the hardening milestone. Each maps to a roadmap phase.
 
 ### Testing
 
-- [ ] **TEST-01**: Test runners are set up for both the frontend and the backend
+- [x] **TEST-01**: Test runners are set up for both the frontend and the backend
 - [ ] **TEST-02**: Regression tests cover the hardened paths — auth guards, message delivery, conversation creation, and the fixed frontend bugs
 
 ## v2 Requirements
@@ -113,13 +113,13 @@ Which phase covers which requirement. Populated during roadmap creation.
 | FE-03 | Phase 4 | Pending |
 | FE-04 | Phase 4 | Pending |
 | BE-01 | Phase 1 | Complete |
-| BE-02 | Phase 1 | Pending |
-| BE-03 | Phase 1 | Pending |
+| BE-02 | Phase 1 | Complete |
+| BE-03 | Phase 1 | Complete |
 | PERF-01 | Phase 4 | Pending |
 | PERF-02 | Phase 4 | Pending |
 | PERF-03 | Phase 4 | Pending |
 | CFG-01 | Phase 1 | Complete |
-| TEST-01 | Phase 1 | Pending |
+| TEST-01 | Phase 1 | Complete |
 | TEST-02 | Phase 4 | Pending |
 
 **Coverage:**

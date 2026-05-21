@@ -18,7 +18,7 @@ messaging third, then frontend quality and performance last.
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation** - Env config, dead code removal, socket module extraction, and test runner setup
+- [x] **Phase 1: Foundation** - Env config, dead code removal, socket module extraction, and test runner setup (completed 2026-05-21)
 - [ ] **Phase 2: Security & Auth** - Auth guards on unprotected routes, CORS, credential hygiene, and token refresh
 - [ ] **Phase 3: Messaging Reliability** - Fix real-time receive, eliminate socket sprawl, targeted delivery, and conversation integrity
 - [ ] **Phase 4: Frontend Quality & Performance** - Frontend bug fixes, error boundary, pagination, DB indexes, and regression tests
@@ -48,7 +48,7 @@ Plans:
 
 **Wave 2** *(blocked on Wave 1 completion)*
 
-- [ ] 01-03-PLAN.md — Dead code removal, updateBio rename, test runner setup (BE-02, BE-03, TEST-01)
+- [x] 01-03-PLAN.md — Dead code removal, updateBio rename, test runner setup (BE-02, BE-03, TEST-01)
 
 ### Phase 2: Security & Auth
 
@@ -104,7 +104,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 2/3 | In Progress|  |
+| 1. Foundation | 3/3 | Complete   | 2026-05-21 |
 | 2. Security & Auth | 0/TBD | Not started | - |
 | 3. Messaging Reliability | 0/TBD | Not started | - |
 | 4. Frontend Quality & Performance | 0/TBD | Not started | - |

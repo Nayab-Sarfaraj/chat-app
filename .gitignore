@@ -1,0 +1,12 @@
+.agent
+.claude
+.codex
+.kilo
+.cursor
+
+# Environment files
+.env
+*.env
+!*.env.example
+frontend/.env
+server/.env

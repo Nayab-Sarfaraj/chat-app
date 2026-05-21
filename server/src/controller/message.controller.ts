@@ -8,7 +8,7 @@ import { Validator } from "node-input-validator";
 import supabase from "../config/supabase.js";
 import Message from "../models/message.model.js";
 import Conversation from "../models/conversation.model.js";
-import { getRecieverSocketId, io } from "../server.js";
+import { getRecieverSocketId, io } from "../config/socket.js";
 export const sendMessage = async (
   req: Request,
   res: Response,

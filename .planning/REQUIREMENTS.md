@@ -17,7 +17,7 @@ Requirements for the hardening milestone. Each maps to a roadmap phase.
 - [ ] **SEC-03**: Express CORS uses an explicit origin allowlist instead of wildcard `*` with credentials
 - [ ] **SEC-04**: Socket.IO CORS origin matches the real client; the stale `localhost:3000` config is removed
 - [ ] **SEC-05**: Auth middleware no longer logs the full Supabase user object
-- [ ] **SEC-06**: Supabase credentials and Google OAuth client IDs are read from env config, not hardcoded in source
+- [x] **SEC-06**: Supabase credentials and Google OAuth client IDs are read from env config, not hardcoded in source
 
 ### Messaging
 
@@ -59,7 +59,7 @@ Requirements for the hardening milestone. Each maps to a roadmap phase.
 
 ### Config
 
-- [ ] **CFG-01**: API and socket base URLs are env-driven — no hardcoded localhost or device IP
+- [x] **CFG-01**: API and socket base URLs are env-driven — no hardcoded localhost or device IP
 
 ### Testing
 
@@ -94,7 +94,7 @@ Which phase covers which requirement. Populated during roadmap creation.
 | SEC-03 | Phase 2 | Pending |
 | SEC-04 | Phase 2 | Pending |
 | SEC-05 | Phase 2 | Pending |
-| SEC-06 | Phase 1 | Pending |
+| SEC-06 | Phase 1 | Complete |
 | MSG-01 | Phase 3 | Pending |
 | MSG-02 | Phase 3 | Pending |
 | MSG-03 | Phase 3 | Pending |
@@ -118,7 +118,7 @@ Which phase covers which requirement. Populated during roadmap creation.
 | PERF-01 | Phase 4 | Pending |
 | PERF-02 | Phase 4 | Pending |
 | PERF-03 | Phase 4 | Pending |
-| CFG-01 | Phase 1 | Pending |
+| CFG-01 | Phase 1 | Complete |
 | TEST-01 | Phase 1 | Pending |
 | TEST-02 | Phase 4 | Pending |
 

@@ -68,6 +68,10 @@ roadmap get generated. -->
 - [ ] Fix the defects logged in the codebase map (broken real-time receive,
   socket-per-render, unauthenticated routes, missing pagination, no tests)
   before layering new pillars on top
+  - ✓ Phase 1 (Foundation) complete — env-driven config, secrets out of
+    source, socket module extracted (circular import broken), dead code
+    removed, test runners installed. Phases 2-4 (security, messaging,
+    quality) still pending.
 
 ### Out of Scope
 
@@ -131,6 +135,7 @@ per message whether to own their words; DMs keep private conversation real.
 | Channels: official (admin-created) + student-created | Official channels seed structure; user-created channels drive organic growth | — Pending |
 | Report → moderation queue; server tracks real author of anon posts | Anonymous posting needs an abuse backstop; ban repeat offenders without exposing identity | — Pending |
 | Build on the existing MVP rather than rewrite | MVP auth + DM messaging already work; harden and extend them | — Pending |
+| Supabase anon key left in git history at Phase 1 close | User accepted residual risk (anon key, RLS-gated); rotation tracked in `01-HUMAN-UAT.md` | ⚠️ Revisit |
 
 ## Evolution
 
@@ -150,4 +155,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-05-21 after initialization*
+*Last updated: 2026-05-21 after Phase 1 (Foundation) completion*

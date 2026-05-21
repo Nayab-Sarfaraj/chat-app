@@ -1,5 +1,4 @@
 import mongoose, { Document } from "mongoose";
-const messageSchema = new mongoose.Schema({});
 export interface IConversation {
   participants: string[];
   messages: mongoose.Types.ObjectId[];

@@ -4,11 +4,11 @@ import { api } from "@/lib/api";
 
 
 const useMessageAPI=()=>{
-    
-    const useGetAllMessages=async()=>{
-       
+
+    const useGetAllMessages=async(receiverId: string)=>{
+
           const { data } = await api.get(
-          `/message/7117ba0b-3853-4003-8a95-073602ceca3f`
+          `/message/${receiverId}`
         );
         return data
     }

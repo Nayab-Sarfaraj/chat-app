@@ -3,7 +3,7 @@ import { useUserStore } from "@/store/user";
 
 // Create axios instance
 export const api = axios.create({
-  baseURL: "http://10.55.199.45:8080/api",
+  baseURL: process.env.EXPO_PUBLIC_API_URL ?? "http://localhost:8080/api",
 });
 
 api.interceptors.request.use((config) => {

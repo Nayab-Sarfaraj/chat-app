@@ -35,9 +35,8 @@ const SignInWithGoogle = () => {
 
   useEffect(() => {
     GoogleSignin.configure({
-      webClientId:
-        "1073968709743-veggfbo1kfkd3iul62kcej6tub56inlc.apps.googleusercontent.com",
-        iosClientId:"1073968709743-a94in8dc355su2locj0fh5g006bs8sl5.apps.googleusercontent.com"
+      webClientId: process.env.EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID ?? "",
+      iosClientId: process.env.EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID ?? "",
     });
   }, []);
 

@@ -26,7 +26,7 @@ Requirements for the hardening milestone. Each maps to a roadmap phase.
 - [ ] **MSG-03**: Socket connections disconnect cleanly when a screen unmounts
 - [ ] **MSG-04**: Messages are delivered only to conversation participants — the global `io.emit` broadcast path is removed
 - [ ] **MSG-05**: Sending a message uses a single delivery path with no duplication
-- [ ] **MSG-06**: Socket `io` and `getRecieverSocketId` live in a neutral module, removing the circular import
+- [x] **MSG-06**: Socket `io` and `getRecieverSocketId` live in a neutral module, removing the circular import
 
 ### Reliability
 
@@ -47,7 +47,7 @@ Requirements for the hardening milestone. Each maps to a roadmap phase.
 
 ### Backend
 
-- [ ] **BE-01**: `userSocketMap` is typed as `Record<string, string>`
+- [x] **BE-01**: `userSocketMap` is typed as `Record<string, string>`
 - [ ] **BE-02**: Dead code is removed — `loadEnv.ts`, the orphaned `messageSchema` declarations, and hardcoded test UUIDs
 - [ ] **BE-03**: `updateUser` is scoped to match its actual behavior (renamed to bio-only, or given an explicit field allowlist)
 
@@ -100,7 +100,7 @@ Which phase covers which requirement. Populated during roadmap creation.
 | MSG-03 | Phase 3 | Pending |
 | MSG-04 | Phase 3 | Pending |
 | MSG-05 | Phase 3 | Pending |
-| MSG-06 | Phase 1 | Pending |
+| MSG-06 | Phase 1 | Complete |
 | REL-01 | Phase 2 | Pending |
 | REL-02 | Phase 4 | Pending |
 | REL-03 | Phase 2 | Pending |
@@ -112,7 +112,7 @@ Which phase covers which requirement. Populated during roadmap creation.
 | FE-02 | Phase 4 | Pending |
 | FE-03 | Phase 4 | Pending |
 | FE-04 | Phase 4 | Pending |
-| BE-01 | Phase 1 | Pending |
+| BE-01 | Phase 1 | Complete |
 | BE-02 | Phase 1 | Pending |
 | BE-03 | Phase 1 | Pending |
 | PERF-01 | Phase 4 | Pending |

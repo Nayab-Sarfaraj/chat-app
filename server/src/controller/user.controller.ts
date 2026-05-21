@@ -65,7 +65,7 @@ export const deleteUser = async (
   }
 };
 
-export const updateUser = async (
+export const updateBio = async (
   req: Request,
   res: Response,
   next: NextFunction,
